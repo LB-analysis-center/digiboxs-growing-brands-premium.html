@@ -1,0 +1,1879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digiboxs | Packaging That Makes Growing Brands Look Premium</title>
+  <meta
+    name="description"
+    content="Packaging that makes growing brands look premium. Low MOQ, 3D preview, and a simple online experience so your brand can look premium from day one."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --dark: #0f172a;
+      --dark-2: #111827;
+      --soft: #f8fafc;
+      --line: #e5e7eb;
+      --text: #111827;
+      --muted: #6b7280;
+      --white: #ffffff;
+      --green: #10b981;
+      --radius: 24px;
+      --shadow: 0 20px 50px rgba(15,23,42,.08);
+      --max: 1180px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      line-height: 1.58;
+      background: var(--white);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(90%, var(--max));
+      margin: auto;
+    }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      background: rgba(255,255,255,.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-inner {
+      height: 78px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 900;
+      letter-spacing: -.05em;
+    }
+
+    .logo span {
+      color: var(--primary);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+      color: #374151;
+      font-weight: 600;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px;
+      border-radius: 999px;
+      font-weight: 700;
+      transition: .2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      box-shadow: 0 12px 30px rgba(37,99,235,.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-outline {
+      border: 1px solid rgba(255,255,255,.3);
+      color: white;
+    }
+
+    .hero {
+      padding: 112px 0 96px;
+      background:
+        radial-gradient(circle at top right, rgba(37,99,235,.25), transparent 30%),
+        linear-gradient(135deg,#020617 0%,#0f172a 50%,#111827 100%);
+      color: white;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(37,99,235,.15);
+      border: 1px solid rgba(96,165,250,.35);
+      color: #93c5fd;
+      font-size: .84rem;
+      font-weight: 800;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.8rem, 7vw, 5.5rem);
+      line-height: .95;
+      letter-spacing: -.06em;
+      font-weight: 900;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 span {
+      color: #60a5fa;
+    }
+
+    .hero p {
+      color: rgba(255,255,255,.78);
+      font-size: 1.05rem;
+      max-width: 600px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 34px;
+    }
+
+    .hero-points {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 14px;
+    }
+
+    .hero-point {
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    .hero-point strong {
+      display: block;
+      font-size: 1.2rem;
+      color: white;
+      margin-bottom: 6px;
+    }
+
+    .hero-point span {
+      font-size: .82rem;
+      color: rgba(255,255,255,.7);
+      font-weight: 600;
+    }
+
+    .hero-card {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 32px;
+      padding: 28px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 40px 80px rgba(0,0,0,.3);
+    }
+
+    .mockup-grid {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 16px;
+    }
+
+    .mockup {
+      height: 190px;
+      border-radius: 24px;
+      background: linear-gradient(135deg,#dbeafe,#ffffff);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: end;
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .mockup::before {
+      content: '';
+      width: 110px;
+      height: 110px;
+      background: linear-gradient(135deg,#ffffff,#bfdbfe);
+      position: absolute;
+      top: 28px;
+      right: 28px;
+      border-radius: 20px;
+      transform: rotate(12deg);
+    }
+
+    .mockup-label {
+      position: relative;
+      z-index: 2;
+      background: white;
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: .82rem;
+      font-weight: 700;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    }
+
+    section {
+      padding: 108px 0;
+    }
+
+    .section-head {
+      max-width: 760px;
+      margin: auto auto 50px;
+      text-align: center;
+    }
+
+    .label {
+      color: var(--primary);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: .78rem;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 5vw, 3.6rem);
+      line-height: 1;
+      letter-spacing: -.05em;
+      margin-bottom: 18px;
+    }
+
+    .section-head p,
+    .lead {
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    .bg-soft {
+      background: var(--soft);
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 20px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 18px;
+      background: #dbeafe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      color: var(--muted);
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .flow-step {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 18px;
+      padding: 18px;
+      border-radius: 18px;
+      background: white;
+      margin-bottom: 14px;
+      border: 1px solid var(--line);
+    }
+
+    .num {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+    }
+
+    .emotional {
+      background:
+        radial-gradient(circle at top left, rgba(37,99,235,.15), transparent 30%),
+        #eff6ff;
+    }
+
+    .emotion-grid {
+      display: grid;
+      grid-template-columns: repeat(5,1fr);
+      gap: 16px;
+      margin-top: 40px;
+    }
+
+    .emotion-card {
+      height: 260px;
+      border-radius: 28px;
+      background: linear-gradient(135deg,#ffffff,#dbeafe);
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: end;
+      padding: 18px;
+    }
+
+    .emotion-card::before {
+      content: '';
+      position: absolute;
+      width: 120px;
+      height: 180px;
+      background: white;
+      top: 28px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-10deg);
+      border-radius: 22px;
+    }
+
+    .emotion-label {
+      position: relative;
+      z-index: 2;
+      background: rgba(255,255,255,.92);
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: .82rem;
+      font-weight: 700;
+    }
+
+    .trust-strip {
+      padding: 18px 0;
+      background: linear-gradient(90deg,var(--primary),var(--primary-dark));
+      color: white;
+    }
+
+    .trust-inner {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      font-weight: 700;
+    }
+
+    .cta {
+      background: linear-gradient(135deg,#2563eb,#1d4ed8);
+      color: white;
+      text-align: center;
+    }
+
+    .cta h2 {
+      color: white;
+    }
+
+    .cta p {
+      max-width: 720px;
+      margin: auto auto 28px;
+      color: rgba(255,255,255,.85);
+    }
+
+    footer {
+      background: var(--dark);
+      color: rgba(255,255,255,.7);
+      padding: 70px 0 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    footer h4 {
+      color: white;
+      margin-bottom: 14px;
+    }
+
+    footer ul {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.08);
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+
+    .trust-logos {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      margin-top: 34px;
+    }
+
+    .trust-logo {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px;
+      text-align: center;
+      font-weight: 800;
+      color: #475569;
+      box-shadow: var(--shadow);
+    }
+
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 36px;
+    }
+
+    .proof-card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 26px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .proof-card strong {
+      display: block;
+      color: var(--primary);
+      font-size: 2rem;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 38px;
+    }
+
+    .showcase-card {
+      min-height: 300px;
+      border-radius: 28px;
+      background: linear-gradient(145deg, #ffffff, #dbeafe);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: end;
+      padding: 20px;
+    }
+
+    .showcase-card::before {
+      content: '';
+      position: absolute;
+      width: 150px;
+      height: 180px;
+      background: linear-gradient(145deg,#ffffff,#bfdbfe);
+      top: 42px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-9deg);
+      border-radius: 24px;
+      box-shadow: 22px 24px 0 rgba(37,99,235,.16);
+    }
+
+    .showcase-card:nth-child(2)::before {
+      width: 185px;
+      height: 120px;
+      top: 64px;
+      transform: translateX(-50%) rotate(5deg);
+    }
+
+    .showcase-card:nth-child(3)::before {
+      width: 160px;
+      height: 150px;
+      border-radius: 999px 999px 24px 24px;
+      transform: translateX(-50%) rotate(0deg);
+    }
+
+    .showcase-card:nth-child(4)::before {
+      width: 190px;
+      height: 130px;
+      top: 62px;
+      transform: translateX(-50%) rotate(-6deg);
+    }
+
+    .showcase-label {
+      position: relative;
+      z-index: 2;
+      background: rgba(255,255,255,.94);
+      border: 1px solid rgba(255,255,255,.7);
+      padding: 12px 16px;
+      border-radius: 999px;
+      font-weight: 800;
+      color: var(--dark);
+      box-shadow: 0 12px 30px rgba(15,23,42,.08);
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--line);
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+      padding: 20px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .comparison-table th {
+      background: var(--dark);
+      color: white;
+      font-size: .95rem;
+    }
+
+    .comparison-table td {
+      color: var(--muted);
+    }
+
+    .comparison-table td strong {
+      color: var(--text);
+    }
+
+    .industry-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      margin-top: 36px;
+    }
+
+    .industry-tile {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      min-height: 180px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .industry-tile span {
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      background: #dbeafe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+    }
+
+    .industry-tile h3 {
+      font-size: 1rem;
+      line-height: 1.25;
+    }
+
+
+
+    .realistic-visual {
+      position: relative;
+      min-height: 340px;
+      border-radius: 32px;
+      background:
+        radial-gradient(circle at 30% 25%, rgba(255,255,255,.95), transparent 20%),
+        linear-gradient(145deg, #e0f2fe, #ffffff 45%, #dbeafe);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--line);
+    }
+
+    .realistic-visual::before {
+      content: '';
+      position: absolute;
+      width: 180px;
+      height: 210px;
+      border-radius: 24px;
+      background:
+        linear-gradient(145deg, #ffffff 0%, #eff6ff 55%, #bfdbfe 100%);
+      left: 54%;
+      top: 52px;
+      transform: translateX(-50%) rotate(-8deg);
+      box-shadow:
+        28px 28px 0 rgba(37,99,235,.12),
+        0 28px 60px rgba(15,23,42,.18);
+    }
+
+    .realistic-visual::after {
+      content: 'Brand Box';
+      position: absolute;
+      left: 50%;
+      top: 145px;
+      transform: translateX(-50%) rotate(-8deg);
+      font-weight: 900;
+      color: #1e3a8a;
+      letter-spacing: -.03em;
+    }
+
+    .visual-caption {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: 24px;
+      background: rgba(255,255,255,.92);
+      border: 1px solid rgba(255,255,255,.8);
+      border-radius: 20px;
+      padding: 16px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 16px 40px rgba(15,23,42,.12);
+      font-weight: 800;
+    }
+
+    .founder-section {
+      background:
+        radial-gradient(circle at top right, rgba(37,99,235,.14), transparent 30%),
+        linear-gradient(135deg, #020617, #0f172a);
+      color: white;
+    }
+
+    .founder-section h2 {
+      color: white;
+    }
+
+    .founder-section .lead {
+      color: rgba(255,255,255,.75);
+    }
+
+    .founder-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 38px;
+    }
+
+    .founder-card {
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 24px;
+      padding: 28px;
+    }
+
+    .founder-card h3 {
+      color: white;
+      margin-bottom: 10px;
+    }
+
+    .founder-card p {
+      color: rgba(255,255,255,.68);
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .testimonial {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .stars {
+      color: #f59e0b;
+      letter-spacing: .08em;
+      margin-bottom: 14px;
+      font-weight: 900;
+    }
+
+    .testimonial blockquote {
+      color: #334155;
+      font-style: italic;
+      margin-bottom: 18px;
+    }
+
+    .reviewer {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: white;
+      font-weight: 900;
+    }
+
+
+
+    /* Premium polish: motion, visual trust, whitespace */
+    .card,
+    .flow-step,
+    .emotion-card,
+    .showcase-card,
+    .industry-tile,
+    .testimonial,
+    .proof-card,
+    .trust-logo,
+    .mockup,
+    .hero-card {
+      transition:
+        transform .28s ease,
+        box-shadow .28s ease,
+        border-color .28s ease,
+        background .28s ease;
+    }
+
+    .card:hover,
+    .flow-step:hover,
+    .industry-tile:hover,
+    .testimonial:hover,
+    .proof-card:hover,
+    .trust-logo:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 26px 70px rgba(15,23,42,.13);
+      border-color: rgba(37,99,235,.22);
+    }
+
+    .hero-card {
+      animation: floatCard 6s ease-in-out infinite;
+    }
+
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      animation: revealUp .75s ease forwards;
+    }
+
+    .reveal-delay-1 { animation-delay: .12s; }
+    .reveal-delay-2 { animation-delay: .24s; }
+    .reveal-delay-3 { animation-delay: .36s; }
+
+    @keyframes revealUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .metrics-bar {
+      background: #ffffff;
+      border-bottom: 1px solid var(--line);
+      padding: 28px 0;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .metric-item {
+      background: linear-gradient(145deg, #ffffff, #f8fafc);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 24px;
+      text-align: center;
+      box-shadow: 0 16px 45px rgba(15,23,42,.06);
+    }
+
+    .metric-item strong {
+      display: block;
+      font-size: 2rem;
+      line-height: 1;
+      color: var(--primary);
+      letter-spacing: -.04em;
+      margin-bottom: 8px;
+    }
+
+    .metric-item span {
+      color: var(--muted);
+      font-size: .9rem;
+      font-weight: 700;
+    }
+
+    .photo-showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 42px;
+    }
+
+    .photo-card {
+      position: relative;
+      min-height: 360px;
+      border-radius: 30px;
+      overflow: hidden;
+      border: 1px solid rgba(226,232,240,.9);
+      box-shadow: 0 24px 70px rgba(15,23,42,.12);
+      background:
+        radial-gradient(circle at 50% 20%, rgba(255,255,255,.95), transparent 22%),
+        linear-gradient(145deg, #f8fafc, #dbeafe 48%, #ffffff);
+      display: flex;
+      align-items: flex-end;
+      padding: 22px;
+      transition: transform .35s ease, box-shadow .35s ease;
+    }
+
+    .photo-card:hover {
+      transform: translateY(-10px) scale(1.015);
+      box-shadow: 0 34px 90px rgba(15,23,42,.18);
+    }
+
+    .photo-card::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 46px;
+      width: 170px;
+      height: 215px;
+      border-radius: 26px;
+      transform: translateX(-50%) rotate(-8deg);
+      background:
+        linear-gradient(145deg, rgba(255,255,255,.95), rgba(239,246,255,.94)),
+        repeating-linear-gradient(90deg, rgba(37,99,235,.05) 0 8px, transparent 8px 16px);
+      box-shadow:
+        26px 30px 0 rgba(37,99,235,.13),
+        0 30px 60px rgba(15,23,42,.18);
+    }
+
+    .photo-card::after {
+      position: absolute;
+      left: 50%;
+      top: 145px;
+      transform: translateX(-50%) rotate(-8deg);
+      color: #1e3a8a;
+      font-weight: 900;
+      letter-spacing: -.04em;
+      font-size: 1rem;
+    }
+
+    .photo-card.skincare::after { content: "SKINCARE"; }
+    .photo-card.coffee::after { content: "COFFEE"; }
+    .photo-card.mailer::after { content: "MAILER"; }
+    .photo-card.candle::after { content: "CANDLE"; }
+
+    .photo-card.coffee {
+      background:
+        radial-gradient(circle at 45% 20%, rgba(255,255,255,.9), transparent 22%),
+        linear-gradient(145deg, #fef3c7, #e0f2fe 55%, #ffffff);
+    }
+
+    .photo-card.coffee::before {
+      width: 190px;
+      height: 145px;
+      top: 80px;
+      border-radius: 28px;
+      transform: translateX(-50%) rotate(4deg);
+      background: linear-gradient(145deg, #ffffff, #dbeafe);
+    }
+
+    .photo-card.mailer {
+      background:
+        radial-gradient(circle at 52% 22%, rgba(255,255,255,.92), transparent 22%),
+        linear-gradient(145deg, #e0f2fe, #f8fafc 54%, #ffffff);
+    }
+
+    .photo-card.mailer::before {
+      width: 210px;
+      height: 138px;
+      top: 86px;
+      border-radius: 22px;
+      transform: translateX(-50%) rotate(-4deg);
+    }
+
+    .photo-card.candle {
+      background:
+        radial-gradient(circle at 40% 18%, rgba(255,255,255,.95), transparent 22%),
+        linear-gradient(145deg, #f5f3ff, #dbeafe 52%, #ffffff);
+    }
+
+    .photo-card.candle::before {
+      width: 155px;
+      height: 175px;
+      top: 68px;
+      border-radius: 999px 999px 28px 28px;
+      transform: translateX(-50%) rotate(0deg);
+    }
+
+    .photo-caption {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      background: rgba(255,255,255,.92);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,.85);
+      border-radius: 20px;
+      padding: 16px;
+      box-shadow: 0 18px 45px rgba(15,23,42,.1);
+    }
+
+    .photo-caption strong {
+      display: block;
+      color: var(--text);
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    .photo-caption span {
+      color: var(--muted);
+      font-size: .86rem;
+      font-weight: 600;
+    }
+
+    .visual-note {
+      max-width: 760px;
+      margin: 22px auto 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+
+    .hero .eyebrow,
+    .hero h1,
+    .hero p,
+    .hero-actions,
+    .hero-points {
+      animation: revealUp .7s ease forwards;
+    }
+
+    .hero h1 { animation-delay: .08s; }
+    .hero p { animation-delay: .16s; }
+    .hero-actions { animation-delay: .24s; }
+    .hero-points { animation-delay: .32s; }
+
+
+
+    .launch-ready {
+      background:
+        radial-gradient(circle at 10% 20%, rgba(37,99,235,.12), transparent 28%),
+        linear-gradient(135deg, #ffffff, #f8fafc);
+    }
+
+    .launch-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .launch-panel {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 34px;
+      box-shadow: var(--shadow);
+    }
+
+    .launch-panel h3 {
+      font-size: 1.45rem;
+      letter-spacing: -.03em;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    .launch-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .launch-list div {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      color: var(--muted);
+    }
+
+    .launch-list strong {
+      color: var(--primary);
+      flex: 0 0 auto;
+    }
+
+    .asset-checklist {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 40px;
+    }
+
+    .asset-card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .asset-card::after {
+      content: "";
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      border-radius: 999px;
+      background: rgba(37,99,235,.08);
+      right: -36px;
+      top: -36px;
+    }
+
+    .asset-card h3 {
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    .asset-card p {
+      color: var(--muted);
+    }
+
+    .brand-moat {
+      background:
+        radial-gradient(circle at top left, rgba(37,99,235,.18), transparent 32%),
+        linear-gradient(135deg, #020617, #0f172a);
+      color: white;
+      text-align: center;
+    }
+
+    .brand-moat h2 {
+      color: white;
+    }
+
+    .brand-moat p {
+      color: rgba(255,255,255,.74);
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .moat-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 34px;
+    }
+
+    .moat-tags span {
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 999px;
+      padding: 12px 18px;
+      color: rgba(255,255,255,.86);
+      font-weight: 800;
+    }
+
+    .ad-ready-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .ad-ready-cta::after {
+      content: "→";
+      transition: transform .2s ease;
+    }
+
+    .ad-ready-cta:hover::after {
+      transform: translateX(4px);
+    }
+
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .split,
+      .grid-3,
+      .grid-4,
+      .emotion-grid,
+      .trust-logos,
+      .proof-grid,
+      .showcase-grid,
+      .industry-grid,
+      .founder-cards,
+      .testimonial-grid,
+      .metrics-grid,
+      .photo-showcase-grid,
+      .launch-grid,
+      .asset-checklist,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-points {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 90px 0 70px;
+      }
+
+      section {
+        padding: 70px 0;
+      }
+
+      .hero-points {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <div class="logo">digi<span>boxs</span></div>
+
+    <ul class="nav-links">
+      <li><a href="#why">Traditional Process vs Digiboxs Experience</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#workflow">Workflow</a></li>
+      <li><a href="#lowmoq">Low MOQ</a></li>
+    </ul>
+
+    <a href="#cta" class="btn btn-primary">Get Instant Quote</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+
+    <div>
+      <div class="eyebrow">Brand Enablement Platform for Growing Brands</div>
+
+      <h1>
+        Packaging That Makes <span>Growing Brands Look Premium</span>
+      </h1>
+
+      <p>
+        Low MOQ, 3D preview, and a simple online experience — so you can look premium from day one.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#cta" class="btn btn-primary">Create Packaging That Sells</a>
+        <a href="#products" class="btn btn-outline">See Packaging Examples</a>
+      </div>
+
+      <div class="hero-points">
+        <div class="hero-point">
+          <strong>Low MOQ</strong>
+          <span>Perfect for Growing Brands</span>
+        </div>
+
+        <div class="hero-point">
+          <strong>Instant Quote</strong>
+          <span>Fast & Transparent</span>
+        </div>
+
+        <div class="hero-point">
+          <strong>3D Preview</strong>
+          <span>Visualize Before Print</span>
+        </div>
+
+        <div class="hero-point">
+          <strong>Easy Ordering</strong>
+          <span>No Complicated Process</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="realistic-visual">
+        <div class="visual-caption">
+          <span>Premium packaging preview</span>
+          <span style="color:var(--primary);">Low MOQ Ready</span>
+        </div>
+      </div>
+    </div>
+
+        <div class="mockup">
+          <div class="mockup-label">Coffee Brand</div>
+        </div>
+
+        <div class="mockup">
+          <div class="mockup-label">Bakery Box</div>
+        </div>
+
+        <div class="mockup">
+          <div class="mockup-label">E-commerce Mailer</div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="trust-strip">
+  <div class="container trust-inner">
+    <span>Low Minimum Orders</span>
+    <span>3D Packaging Preview</span>
+    <span>Instant Quote System</span>
+    <span>Built for Growing Brands</span>
+    <span>Factory Production Support</span>
+  </div>
+</div>
+
+<section class="bg-soft" id="trusted">
+  <div class="container section-head">
+    <div class="label">Trusted by Growing Brands</div>
+    <h2>Built for Brand Owners Who Care About First Impressions</h2>
+    <p>For creators, founders, e-commerce sellers, and independent brands that want packaging to feel premium from day one.</p>
+  </div>
+
+  <div class="container trust-logos">
+    <div class="trust-logo">Skincare Brand</div>
+    <div class="trust-logo">Coffee Roaster</div>
+    <div class="trust-logo">Bakery Shop</div>
+    <div class="trust-logo">DTC Store</div>
+    <div class="trust-logo">Lifestyle Brand</div>
+  </div>
+
+  <div class="container proof-grid">
+    <div class="proof-card"><strong>Low</strong><span>Minimum Orders</span></div>
+    <div class="proof-card"><strong>3D</strong><span>Packaging Preview</span></div>
+    <div class="proof-card"><strong>Fast</strong><span>Online Quote Flow</span></div>
+    <div class="proof-card"><strong>Pro</strong><span>Factory Support</span></div>
+  </div>
+</section>
+
+
+<section id="social-proof">
+  <div class="container section-head">
+    <div class="label">Social Proof</div>
+    <h2>Built for Modern E-commerce Brands</h2>
+    <p>Use this section for real reviews later. For now, it gives the page the trust layer needed to feel like a real platform.</p>
+  </div>
+
+  <div class="container testimonial-grid">
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <blockquote>“The packaging made our first product launch feel much more premium. The process was simple and clear.”</blockquote>
+      <div class="reviewer"><div class="avatar">SK</div><div><strong>Skincare Founder</strong><br><span>Growing beauty brand</span></div></div>
+    </div>
+
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <blockquote>“Low minimums helped us test a new coffee packaging concept without overcommitting inventory.”</blockquote>
+      <div class="reviewer"><div class="avatar">CR</div><div><strong>Coffee Roaster</strong><br><span>Independent brand</span></div></div>
+    </div>
+
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <blockquote>“Our unboxing experience looked more professional immediately. Customers noticed the difference.”</blockquote>
+      <div class="reviewer"><div class="avatar">DT</div><div><strong>DTC Store Owner</strong><br><span>E-commerce brand</span></div></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="brand-moat">
+  <div class="container section-head">
+    <div class="label">Brand Enablement Platform</div>
+    <h2>Not Just Packaging. A Faster Way to Make Your Brand Feel Real.</h2>
+    <p>Digiboxs is positioned to help growing brands move from idea to professional packaging faster — with visual confidence, lower risk, and a workflow designed for modern commerce.</p>
+
+    <div class="moat-tags">
+      <span>Brand Launches</span>
+      <span>Product Drops</span>
+      <span>DTC Stores</span>
+      <span>Creator Brands</span>
+      <span>Independent Retail</span>
+      <span>E-commerce Growth</span>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="container section-head">
+    <div class="label">Why Growing Brands Choose Digiboxs</div>
+    <h2>Packaging Shouldn't Be Complicated</h2>
+    <p>
+      Growing brands often struggle with high minimum orders, confusing print processes, and slow quotation systems. Digiboxs makes custom packaging simple, fast, and accessible.
+    </p>
+  </div>
+
+  <div class="container grid-4">
+
+    <div class="card">
+      <div class="icon">📦</div>
+      <h3>Low Minimum Orders</h3>
+      <p>
+        Order only what your brand needs — perfect for startups, independent brands, and growing e-commerce businesses.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">⚡</div>
+      <h3>Instant Pricing</h3>
+      <p>
+        Get pricing faster without waiting days for manual quotations.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🖥️</div>
+      <h3>Easy Online Workflow</h3>
+      <p>
+        Choose packaging, upload artwork, preview, and order in one place.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">✨</div>
+      <h3>Look More Professional</h3>
+      <p>
+        Premium packaging helps your products feel more trustworthy and memorable.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="bg-soft" id="workflow">
+  <div class="container split">
+
+    <div>
+      <div class="label">Easy Online Workflow</div>
+      <h2>Create Packaging in Minutes — Without Complicated Print Processes</h2>
+      <p class="lead">
+        Digiboxs helps growing brands create professional packaging through a simple online workflow.
+      </p>
+    </div>
+
+    <div>
+
+      <div class="flow-step">
+        <div class="num">1</div>
+        <div>
+          <h3>Choose Your Packaging Style</h3>
+          <p>Boxes, mailers, paper bags, stickers, inserts, and more.</p>
+        </div>
+      </div>
+
+      <div class="flow-step">
+        <div class="num">2</div>
+        <div>
+          <h3>Customize Size, Material & Finish</h3>
+          <p>Choose the packaging details that fit your brand and product.</p>
+        </div>
+      </div>
+
+      <div class="flow-step">
+        <div class="num">3</div>
+        <div>
+          <h3>Upload Your Logo or Artwork</h3>
+          <p>Upload artwork easily or use your designer's files.</p>
+        </div>
+      </div>
+
+      <div class="flow-step">
+        <div class="num">4</div>
+        <div>
+          <h3>Preview & Order Online</h3>
+          <p>Preview your packaging before production and place your order.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="container section-head">
+    <div class="label">Packaging Products</div>
+    <h2>Professional Packaging for Modern Brands</h2>
+    <p>
+      Packaging solutions designed for e-commerce brands, startups, independent brands, and growing businesses.
+    </p>
+  </div>
+
+  <div class="container grid-3">
+
+    <div class="card">
+      <div class="icon">🧴</div>
+      <h3>Retail-Ready Product Boxes</h3>
+      <p>Premium packaging for skincare, cosmetics, food products, and lifestyle brands.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📬</div>
+      <h3>E-commerce Mailers & Shipping Packaging</h3>
+      <p>Branded mailers and shipping boxes designed for modern online stores.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🛍️</div>
+      <h3>Premium Retail Paper Bags</h3>
+      <p>Professional paper bags for cafes, boutiques, retail stores, and events.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏷️</div>
+      <h3>Custom Stickers & Labels</h3>
+      <p>Brand stickers, product labels, QR labels, and waterproof options.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">💌</div>
+      <h3>Brand Inserts & Thank You Cards</h3>
+      <p>Increase customer experience with branded inserts and promotional materials.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎁</div>
+      <h3>Premium Unboxing & Gift Packaging</h3>
+      <p>Create packaging experiences customers want to photograph and share.</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section>
+  <div class="container section-head reveal">
+    <div class="label">Real Packaging Showcase</div>
+    <h2>Packaging Looks That Feel Ready for Real Brands</h2>
+    <p>Use this section for real photography later. For now, these visual cards simulate premium packaging photography for skincare, coffee, e-commerce, and candle brands.</p>
+  </div>
+
+  <div class="container photo-showcase-grid">
+    <div class="photo-card skincare reveal reveal-delay-1">
+      <div class="photo-caption"><strong>Luxury Skincare Box</strong><span>Clean beauty packaging with premium shelf presence</span></div>
+    </div>
+    <div class="photo-card coffee reveal reveal-delay-2">
+      <div class="photo-caption"><strong>Modern Coffee Mailer</strong><span>Subscription-ready packaging for roasters</span></div>
+    </div>
+    <div class="photo-card mailer reveal reveal-delay-3">
+      <div class="photo-caption"><strong>DTC E-commerce Mailer</strong><span>Unboxing-focused shipping experience</span></div>
+    </div>
+    <div class="photo-card candle reveal reveal-delay-3">
+      <div class="photo-caption"><strong>Candle Gift Box</strong><span>Premium gifting look for lifestyle brands</span></div>
+    </div>
+  </div>
+
+  <p class="visual-note">Note: Replace these CSS mockups with real product photography when final brand assets are ready.</p>
+</section>
+
+<section class="emotional">
+  <div class="container section-head">
+    <div class="label">Brand Experience</div>
+    <h2>Helping Small Brands Look Like Big Brands</h2>
+    <p>
+      Premium packaging helps customers trust your brand faster, remember your product longer, and share the unboxing experience online.
+    </p>
+  </div>
+
+  <div class="container emotion-grid">
+
+    <div class="emotion-card">
+      <div class="emotion-label">Coffee Packaging</div>
+    </div>
+
+    <div class="emotion-card">
+      <div class="emotion-label">Skincare Brand</div>
+    </div>
+
+    <div class="emotion-card">
+      <div class="emotion-label">Bakery Packaging</div>
+    </div>
+
+    <div class="emotion-card">
+      <div class="emotion-label">Fashion Mailer</div>
+    </div>
+
+    <div class="emotion-card">
+      <div class="emotion-label">Candle Packaging</div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="founder-section">
+  <div class="container section-head">
+    <div class="label">Founder Energy</div>
+    <h2>Every Big Brand Started Small</h2>
+    <p class="lead">Built for brand owners who are launching, testing, improving, and scaling — without massive order volumes.</p>
+  </div>
+
+  <div class="container founder-cards">
+    <div class="founder-card">
+      <h3>Launch with Confidence</h3>
+      <p>Create packaging that makes your first product drop feel polished, trustworthy, and ready for customers.</p>
+    </div>
+
+    <div class="founder-card">
+      <h3>Test Before Scaling</h3>
+      <p>Start with practical quantities, test designs, and improve your packaging as your brand grows.</p>
+    </div>
+
+    <div class="founder-card">
+      <h3>Look Professional Early</h3>
+      <p>Give your brand the shelf presence of a larger company, even when you are still growing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bg-soft" id="lowmoq">
+  <div class="container split">
+
+    <div>
+      <div class="label">Low MOQ Advantage</div>
+      <h2>Launch Smart. Scale When You're Ready.</h2>
+      <p class="lead">
+        Premium packaging should be possible before you are ready for massive order volumes.
+      </p>
+    </div>
+
+    <div class="grid-2">
+
+      <div class="flow-step">
+        <div class="num">✓</div>
+        <div>
+          <h3>Better Cash Flow</h3>
+          <p>Don't tie up capital in large packaging inventory.</p>
+        </div>
+      </div>
+
+      <div class="flow-step">
+        <div class="num">✓</div>
+        <div>
+          <h3>Test Before Scaling</h3>
+          <p>Launch new products without massive upfront production.</p>
+        </div>
+      </div>
+
+      <div class="flow-step">
+        <div class="num">✓</div>
+        <div>
+          <h3>Perfect for Product Launches</h3>
+          <p>Ideal for brand launches, seasonal products, limited editions, and campaign drops.</p>
+        </div>
+      </div>
+
+      <div class="flow-step">
+        <div class="num">✓</div>
+        <div>
+          <h3>Easier Inventory Management</h3>
+          <p>Reduce storage pressure and avoid over-ordering packaging.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="bg-soft">
+  <div class="container section-head">
+    <div class="label">Traditional Process vs Digiboxs Experience</div>
+    <h2>A More Modern Way to Create Custom Packaging</h2>
+    <p>Digiboxs should feel easier, faster, and more brand-friendly than the traditional print shop process.</p>
+  </div>
+
+  <div class="container">
+    <table class="comparison-table">
+      <thead>
+        <tr>
+          <th>Traditional Print Shop</th>
+          <th>Digiboxs Platform</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Slow manual quote process</td>
+          <td><strong>Instant online pricing</strong> based on size, quantity, material, and finish</td>
+        </tr>
+        <tr>
+          <td>High minimum order quantities</td>
+          <td><strong>Low minimum orders</strong> built for launches, tests, and growing brands</td>
+        </tr>
+        <tr>
+          <td>Long back-and-forth before production</td>
+          <td><strong>Easy online workflow</strong> from design to approval</td>
+        </tr>
+        <tr>
+          <td>Hard to imagine the final package</td>
+          <td><strong>3D preview</strong> before printing so customers feel confident</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="industries">
+  <div class="container section-head">
+    <div class="label">Industry Packaging</div>
+    <h2>Packaging Ideas for Different Types of Growing Brands</h2>
+    <p>Industry-specific sections help customers find relevant examples faster and improve SEO for high-intent packaging searches.</p>
+  </div>
+
+  <div class="container industry-grid">
+    <div class="industry-tile"><span>🧴</span><h3>Cosmetic Packaging</h3></div>
+    <div class="industry-tile"><span>☕</span><h3>Coffee Packaging</h3></div>
+    <div class="industry-tile"><span>🥐</span><h3>Bakery Packaging</h3></div>
+    <div class="industry-tile"><span>📦</span><h3>E-commerce Packaging</h3></div>
+    <div class="industry-tile"><span>🕯️</span><h3>Candle Packaging</h3></div>
+  </div>
+</section>
+
+<section>
+  <div class="container section-head">
+    <div class="label">Platform Confidence</div>
+    <h2>Backed by Real Packaging Production Thinking</h2>
+    <p>
+      Digiboxs combines online-first ordering with packaging production logic, helping brands move from idea to production with more confidence.
+    </p>
+  </div>
+
+  <div class="container grid-4">
+
+    <div class="card">
+      <div class="icon">🌱</div>
+      <h3>FSC Materials</h3>
+      <p>Responsible paper sourcing options for sustainability-focused brands.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏭</div>
+      <h3>Factory Production Support</h3>
+      <p>From artwork to production with real manufacturing capability.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📋</div>
+      <h3>Quality Workflow</h3>
+      <p>Structured production and approval processes for consistent results.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🚚</div>
+      <h3>Growing Brand Ready</h3>
+      <p>Built to support growing brands and modern e-commerce businesses.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="launch-ready">
+  <div class="container section-head reveal">
+    <div class="label">Go-To-Market Ready</div>
+    <h2>Ready to Validate, Advertise, and Improve with Real Customers</h2>
+    <p>This landing page direction is built for early traction: ads, SEO content, customer interviews, and real packaging case studies.</p>
+  </div>
+
+  <div class="container launch-grid">
+    <div class="launch-panel reveal reveal-delay-1">
+      <h3>What the Page Already Communicates</h3>
+      <div class="launch-list">
+        <div><strong>✓</strong><span>Digiboxs is a modern packaging platform, not an old-school print shop.</span></div>
+        <div><strong>✓</strong><span>Growing brands can order premium packaging without massive minimums.</span></div>
+        <div><strong>✓</strong><span>The experience feels online-first, visual, and simpler than traditional printing.</span></div>
+        <div><strong>✓</strong><span>The offer is clear enough for ads, SEO, and product validation.</span></div>
+      </div>
+    </div>
+
+    <div class="launch-panel reveal reveal-delay-2">
+      <h3>Next Assets to Replace Mockups</h3>
+      <div class="launch-list">
+        <div><strong>1</strong><span>Real skincare, coffee, candle, and e-commerce packaging photography.</span></div>
+        <div><strong>2</strong><span>Customer logos, testimonials, before/after examples, and launch stories.</span></div>
+        <div><strong>3</strong><span>Real case studies showing how packaging improved trust, conversion, or launch quality.</span></div>
+        <div><strong>4</strong><span>Short product videos or scrolling interactions to make the brand feel premium.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container asset-checklist">
+    <div class="asset-card reveal reveal-delay-1">
+      <h3>Real Visuals</h3>
+      <p>Replace CSS mockups with premium packaging photography to make the brand feel real immediately.</p>
+    </div>
+    <div class="asset-card reveal reveal-delay-2">
+      <h3>Real Social Proof</h3>
+      <p>Add customer stories, real brand examples, order counts, and testimonials as soon as they are available.</p>
+    </div>
+    <div class="asset-card reveal reveal-delay-3">
+      <h3>Micro-Interaction</h3>
+      <p>Add subtle scroll animations, hover states, and product movement for a premium SaaS-like experience.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="cta">
+  <div class="container">
+    <h2>Turn Every Package Into a Premium Brand Moment</h2>
+
+    <p>
+      Create premium packaging with low minimum orders, instant quotes, and easy online ordering built for growing brands and modern e-commerce businesses.
+    </p>
+
+    <div class="hero-actions" style="justify-content:center; margin-bottom:0;">
+      <a href="#" class="btn btn-primary" style="background:white; color:#2563eb;">
+        Create Packaging That Sells
+      </a>
+
+      <a href="#" class="btn btn-outline">
+        Get Instant Quote
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+
+    <div>
+      <div class="logo" style="color:white; margin-bottom:14px;">
+        digi<span>boxs</span>
+      </div>
+
+      <p>
+        Professional custom packaging platform for growing brands, e-commerce brands, and independent businesses.
+      </p>
+    </div>
+
+    <div>
+      <h4>Products</h4>
+
+      <ul>
+        <li><a href="#">Product Boxes</a></li>
+        <li><a href="#">Mailers</a></li>
+        <li><a href="#">Paper Bags</a></li>
+        <li><a href="#">Labels & Inserts</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Platform</h4>
+
+      <ul>
+        <li><a href="#">3D Preview</a></li>
+        <li><a href="#">Instant Quote</a></li>
+        <li><a href="#">Low MOQ</a></li>
+        <li><a href="#">Easy Ordering</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Support</h4>
+
+      <ul>
+        <li><a href="#">Packaging Guide</a></li>
+        <li><a href="#">Artwork Help</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="container footer-bottom">
+    <span>© 2026 Digiboxs. All rights reserved.</span>
+    <span>Privacy Policy · Terms · Sitemap</span>
+  </div>
+</footer>
+
+</body>
+</html>
